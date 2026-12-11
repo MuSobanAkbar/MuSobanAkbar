@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Soban Akbar" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg" />
+    <img src="./header-light.svg" width="100%" alt="Soban Akbar, AI engineer" />
+  </picture>
 </p>
 
 <p align="center">
-  AI engineering, built for production · CS at the University of New Brunswick<br />
-  <a href="https://www.linkedin.com/in/soban-akbar/">LinkedIn</a> ·
-  <a href="mailto:mu.sobanakbar@gmail.com">Email</a> ·
-  Fredericton, NB
+  <a href="https://www.linkedin.com/in/soban-/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mu.sobanakbar@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Fredericton,_NB-0D1117?style=flat-square&logo=googlemaps&logoColor=white" alt="Fredericton, NB" />
 </p>
 
 <br />
@@ -46,16 +48,12 @@ Sorts customer emails and drafts replies, but never auto-replies to complaints. 
 
 ### Stack
 
-**Languages** &nbsp; Python · TypeScript · SQL<br />
-**Backend & data** &nbsp; FastAPI · PostgreSQL · React<br />
-**AI** &nbsp; tool calling · structured outputs · evals · RAG<br />
-**Ops** &nbsp; Docker · GitHub Actions · Prometheus · Grafana · Linux
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,react,fastapi,postgres,docker,githubactions,prometheus,grafana,linux,git" alt="Python, TypeScript, React, FastAPI, PostgreSQL, Docker, GitHub Actions, Prometheus, Grafana, Linux, Git" />
+</p>
 
 <br />
 
-### How I build
-
-- **AI reads and writes; code handles anything that must be exactly right.** Prices, totals and safety rules never come from a model.
-- **Measure before shipping.** Every AI feature gets an eval set, with separate gates for the failures that matter.
-- **Plan for failure.** Timeouts, clean errors, and no private data in logs.
-- **Write it down.** Design docs, decision records and honest "known limitations" in every README.
+<p align="center">
+  <img src="./principles.svg" width="100%" alt="How I build: AI reads and writes, code handles anything that must be exactly right. Measure before shipping. Plan for failure. Write it down." />
+</p>
